@@ -1,5 +1,7 @@
 On the markets page is where you choose your currency pair and exchange; You can change the exchange on the price analysis section if required.
-You can get all the ticker details for the pairs on this page. 
+You can get all the ticker details for the pairs on this page.
+
+ 
 **Content**
 1. Filters
 2. Derivatives
