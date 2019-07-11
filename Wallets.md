@@ -1,1 +1,1 @@
-Handling wallet history
+The wallets page on the navbar allows you to filter your balances and gives you more details on your ledger depending on exchange. 
