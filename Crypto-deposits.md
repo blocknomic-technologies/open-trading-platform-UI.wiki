@@ -1,2 +1,1 @@
-# Crypto Deposits
 To deposit crypto into your exchange accounts choose FUNDS on the navbar and select DEPOSIT; You'll be shown a modal from where you can choose both the EXCHANGE and CURRENCY you'll be displayed the address simply deposit and trade.  
